@@ -1,0 +1,6 @@
+{
+  "name": "NetWatch",
+  "description": "Full-stack Network Monitoring System with real ICMP ping checks, latency and packet loss analytics, uptime tracking, role-based security, and PDF/CSV reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
